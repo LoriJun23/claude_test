@@ -1,1 +1,18 @@
-| 2026-12-08 | Day 13 | Look-alike·세그먼트 확장 심화 | Two-tower 샘플링 편향 보정 + ANN(YouTube RecSys19, ScaNN) | 교차 검증 심화(시간·그룹 분할) | 유튜브 외부 DSP 개방 검토; WPP 2027 8.5%; 제미나이 광고 채용 공고; 네이버 AI탭 쇼핑광고 시험 |
+# 광고 데이터 일보 발송 기록
+
+새 세션이 다음 회차 번호를 정하고 중복을 피하는 데 쓰는 기록입니다. 발송 후 맨 아래에 한 줄을 추가합니다.
+
+- 회차: 1회차는 Day 1~20(10/21~11/19), 2회차(심화)는 11/20(Day 1)부터
+- 다음 회차 = 마지막 줄의 Day + 1 (20 다음은 1)
+- 금요일은 오늘의 질문 대신 '이번 주 복습 퀴즈' 5문항(답은 맨 아래 회색 글씨)
+
+| 날짜(KST) | Day | 개념 | 기술(사례) | 데이터 스킬 | 헤드라인 |
+|---|---|---|---|---|---|
+| 2026-11-27 | Day 6 | 식별자와 프라이버시 심화 | 디바이스 그래프 | 가설검정 심화(다중 비교·효과 크기·신뢰구간) | WebMD Ignite/ChatGPT 건강 광고; Adobe 에이전트; ID 인증 정보 유출; 다나와 MCP·네이버 멤버십 |
+| 2026-11-30 | Day 7 | 오디언스 데이터 종류 심화 | 택소노미 매핑(Pinterest, IAB Tech Lab, AWS) | A/B 설계 심화(검정력·MDE·SRM·신기 효과) | 캘리포니아 DROP 감사; 글로벌 프라이버시 총회 AI 에이전트; Shopify 에이전트 매출 3.3배; 네이버 AI 브리핑 ADVoost |
+| 2026-12-01 | Day 8 | 데이터 마트 심화 | 시점 맞추기(Uber Palette, Feast, Depop) | 상관 vs 인과 심화(선택 편향·나쁜 통제) | RISE 재식별 테스트 한계; 구글 CMA AI 클릭 데이터; 카카오 오픈채팅 배너 |
+| 2026-12-02 | Day 9 | 인구통계 ① 라벨 편향 | 성향·중요도 가중(Google 2013, Alibaba, Schnabel 2016) | 회귀 심화(릿지·라쏘·다중공선성) | TTD Open Measurement; Koddi-Subjective 인수; GAM IP 전달 베타; 네이버 상세페이지 광고 |
+| 2026-12-03 | Day 10 | 인구통계 ② 피처·임베딩 | 임베딩 심화(Airbnb, Alibaba EGES, PinnerSage) | 랜덤 포레스트 심화(OOB·순열 중요도) | PubMatic Decision Fabric; Truthset ID Max; DataDome AI 에이전트 트래픽; 플래티어 AI 쇼핑 쏠림 |
+| 2026-12-04 | Day 11 | 인구통계 ③ 모델링·보정 | 다운샘플링 후 확률 보정(Meta 2014, Google 2013) | 그래디언트 부스팅 심화(학습률·조기 종료) + 주간 퀴즈 | iOS 27.3 비공개 차단 목록; Zeta-Tealium 인수; 방송광고 12.8% 감소; 오픈AI 닷츠 |
+| 2026-12-07 | Day 12 | 인구통계 ④ 평가·분포 보정·프라이버시 | MRP(Microsoft Xbox, Google Virtual People) | 모델 평가 심화(정밀도-재현율·기준선) | TVer×SMN TV 시청 데이터; IAB AI 어트리뷰션 조사; IAB Tech Lab CTV 표준; 구글 검색 유입 32.5% |
+| 2026-12-08 | Day 13 | Look-alike·세그먼트 확장 심화 | 두 탑 샘플링 편향 보정 + ANN(YouTube RecSys19, ScaNN) | 교차 검증 심화(시간·그룹 분할) | 유튜브 외부 DSP 개방 검토; WPP 2027 8.5%; 제미나이 광고 채용 공고; 네이버 AI탭 쇼핑광고 시험 |
