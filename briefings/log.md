@@ -16,3 +16,4 @@
 | 2026-12-04 | Day 11 | 인구통계 ③ 모델링·보정 | 다운샘플링 후 확률 보정(Meta 2014, Google 2013) | 그래디언트 부스팅 심화(학습률·조기 종료) + 주간 퀴즈 | iOS 27.3 비공개 차단 목록; Zeta-Tealium 인수; 방송광고 12.8% 감소; 오픈AI 닷츠 |
 | 2026-12-07 | Day 12 | 인구통계 ④ 평가·분포 보정·프라이버시 | MRP(Microsoft Xbox, Google Virtual People) | 모델 평가 심화(정밀도-재현율·기준선) | TVer×SMN TV 시청 데이터; IAB AI 어트리뷰션 조사; IAB Tech Lab CTV 표준; 구글 검색 유입 32.5% |
 | 2026-12-08 | Day 13 | Look-alike·세그먼트 확장 심화 | 두 탑 샘플링 편향 보정 + ANN(YouTube RecSys19, ScaNN) | 교차 검증 심화(시간·그룹 분할) | 유튜브 외부 DSP 개방 검토; WPP 2027 8.5%; 제미나이 광고 채용 공고; 네이버 AI탭 쇼핑광고 시험 |
+| 2026-12-09 | Day 14 | 맥락 타기팅 심화 | 멀티모달·LLM 콘텐츠 분류(Snap, Pinterest P2I, AWS CITM) | 피처 엔지니어링 심화(구간화·조합·누수) | 닐슨 4개사 분리; OpenSincera 1.1 CTV A2CR; PubMatic AgenticOS CTV; 네이버 N클루 종료 |
