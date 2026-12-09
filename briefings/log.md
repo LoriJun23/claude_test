@@ -17,3 +17,4 @@
 | 2026-12-07 | Day 12 | 인구통계 ④ 평가·분포 보정·프라이버시 | MRP(Microsoft Xbox, Google Virtual People) | 모델 평가 심화(정밀도-재현율·기준선) | TVer×SMN TV 시청 데이터; IAB AI 어트리뷰션 조사; IAB Tech Lab CTV 표준; 구글 검색 유입 32.5% |
 | 2026-12-08 | Day 13 | Look-alike·세그먼트 확장 심화 | 두 탑 샘플링 편향 보정 + ANN(YouTube RecSys19, ScaNN) | 교차 검증 심화(시간·그룹 분할) | 유튜브 외부 DSP 개방 검토; WPP 2027 8.5%; 제미나이 광고 채용 공고; 네이버 AI탭 쇼핑광고 시험 |
 | 2026-12-09 | Day 14 | 맥락 타기팅 심화 | 멀티모달·LLM 콘텐츠 분류(Snap, Pinterest P2I, AWS CITM) | 피처 엔지니어링 심화(구간화·조합·누수) | 닐슨 4개사 분리; OpenSincera 1.1 CTV A2CR; PubMatic AgenticOS CTV; 네이버 N클루 종료 |
+| 2026-12-10 | Day 15 | CTR·CVR 예측 심화 | 클릭 예측 모델 계보(Meta 2014 트리+LR, Google DCN V2, Meta DLRM) | K-means 세분화 심화(스케일·그룹 수·초기값) | Premion CTV 2027 조사; 아마존·구글 노출 집계 개편; 구글 검색 광고 재발명 예고; 네이버 허위 리뷰 실형 |
