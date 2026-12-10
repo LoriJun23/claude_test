@@ -18,3 +18,4 @@
 | 2026-12-08 | Day 13 | Look-alike·세그먼트 확장 심화 | 두 탑 샘플링 편향 보정 + ANN(YouTube RecSys19, ScaNN) | 교차 검증 심화(시간·그룹 분할) | 유튜브 외부 DSP 개방 검토; WPP 2027 8.5%; 제미나이 광고 채용 공고; 네이버 AI탭 쇼핑광고 시험 |
 | 2026-12-09 | Day 14 | 맥락 타기팅 심화 | 멀티모달·LLM 콘텐츠 분류(Snap, Pinterest P2I, AWS CITM) | 피처 엔지니어링 심화(구간화·조합·누수) | 닐슨 4개사 분리; OpenSincera 1.1 CTV A2CR; PubMatic AgenticOS CTV; 네이버 N클루 종료 |
 | 2026-12-10 | Day 15 | CTR·CVR 예측 심화 | 클릭 예측 모델 계보(Meta 2014 트리+LR, Google DCN V2, Meta DLRM) | K-means 세분화 심화(스케일·그룹 수·초기값) | Premion CTV 2027 조사; 아마존·구글 노출 집계 개편; 구글 검색 광고 재발명 예고; 네이버 허위 리뷰 실형 |
+| 2026-12-11 | Day 16 | 입찰과 가격 심화(입찰가 깎기·최소 가격) | 밴딧 기반 최소 가격 탐색(Marketing Science 2026, ICML 2021, Amazon AuctionGym) | PCA 심화(스케일·설명된 분산·누수) + 주간 퀴즈 | Origin Frame CTV 일시정지 광고; Simpli.fi CTV 입찰가 깎기; IAB Tech Lab Trusted Server; 네이버 AI 슬롭 차단 |
