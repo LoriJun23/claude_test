@@ -20,3 +20,4 @@
 | 2026-12-10 | Day 15 | CTR·CVR 예측 심화 | 클릭 예측 모델 계보(Meta 2014 트리+LR, Google DCN V2, Meta DLRM) | K-means 세분화 심화(스케일·그룹 수·초기값) | Premion CTV 2027 조사; 아마존·구글 노출 집계 개편; 구글 검색 광고 재발명 예고; 네이버 허위 리뷰 실형 |
 | 2026-12-11 | Day 16 | 입찰과 가격 심화(입찰가 깎기·최소 가격) | 밴딧 기반 최소 가격 탐색(Marketing Science 2026, ICML 2021, Amazon AuctionGym) | PCA 심화(스케일·설명된 분산·누수) + 주간 퀴즈 | Origin Frame CTV 일시정지 광고; Simpli.fi CTV 입찰가 깎기; IAB Tech Lab Trusted Server; 네이버 AI 슬롭 차단 |
 | 2026-12-14 | Day 17 | 측정·어트리뷰션 심화 | MMM·섀플리 값 어트리뷰션(Google Meridian, Meta Robyn, Dalessandro 2012) | 신경망 기초 | Kitsch 스냅챗 지역 실험; EU 법원 메타 이의 기각; Digiday CTV 기기 연결 84% 오류(7일 보충); 카페24 챗GPT 광고 집행 |
+| 2026-12-15 | Day 18 | 광고 실험 설계 심화 | 가짜 광고(ghost ads)·지역 실험·CUPED(Netflix 2026 블로그, Johnson 2017, Google ADKDD 2020, Netflix KDD 2016) | CNN·RNN·트랜스포머 심화 | 넷플릭스 월드컵 미국 중계권; AdExchanger 측정 실험 4단계; 브라질 빅테크 광고 5% 부담금; 메타 뮤즈 국내 출시(최근 7일 보충) |
