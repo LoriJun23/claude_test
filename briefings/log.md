@@ -23,3 +23,4 @@
 | 2026-12-15 | Day 18 | 광고 실험 설계 심화 | 가짜 광고(ghost ads)·지역 실험·CUPED(Netflix 2026 블로그, Johnson 2017, Google ADKDD 2020, Netflix KDD 2016) | CNN·RNN·트랜스포머 심화 | 넷플릭스 월드컵 미국 중계권; AdExchanger 측정 실험 4단계; 브라질 빅테크 광고 5% 부담금; 메타 뮤즈 국내 출시(최근 7일 보충) |
 | 2026-12-16 | Day 19 | 데이터 인프라 심화(로그 파이프라인·IVT) | 무효 트래픽 탐지(Google, Criteo, MRC 지침) | LLM 활용 심화(프롬프트·RAG·에이전트) | 인도 CTV 2028 전망·시청자 수 불일치; Jounce 공급망 보고서; 국내 GEO 경쟁 |
 | 2026-12-17 | Day 20 | 광고 사업 지표 심화 | 인벤토리·매출 시계열 예측(Google Ad Manager, Amazon Ads, Prophet, DeepAR) | 코호트·리텐션 심화 | TiVo Ads×ID5; Beeline·Weborama CTV 교차 측정; TelevisaUnivision Vista; 코바코 TV·디지털 동시 접촉 |
+| 2026-12-18 | Day 1 | 광고 생태계 지도 심화 | 광고 랭킹 깔때기(Meta Andromeda, Pinterest, Meta AdKDD23·Pinterest KDD23) | 퍼널 분석 심화(집단 비교·단계 정의) + 주간 퀴즈 | AppLovin-Criteo 인수; Basis 중간선거 CTV 67%; BVDW 에이전틱 구매 정체; 카카오 카나나 비즈니스 커넥트 |
