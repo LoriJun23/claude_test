@@ -25,3 +25,4 @@
 | 2026-12-17 | Day 20 | 광고 사업 지표 심화 | 인벤토리·매출 시계열 예측(Google Ad Manager, Amazon Ads, Prophet, DeepAR) | 코호트·리텐션 심화 | TiVo Ads×ID5; Beeline·Weborama CTV 교차 측정; TelevisaUnivision Vista; 코바코 TV·디지털 동시 접촉 |
 | 2026-12-18 | Day 1 | 광고 생태계 지도 심화 | 광고 랭킹 깔때기(Meta Andromeda, Pinterest, Meta AdKDD23·Pinterest KDD23) | 퍼널 분석 심화(집단 비교·단계 정의) + 주간 퀴즈 | AppLovin-Criteo 인수; Basis 중간선거 CTV 67%; BVDW 에이전틱 구매 정체; 카카오 카나나 비즈니스 커넥트 |
 | 2026-12-21 | Day 2 | 광고 서버와 의사결정 심화 | 예산 페이싱(LinkedIn KDD14, Twitter 블로그, DoorDash WWW26, Smart Pacing KDD15) | RFM·CLV·CAC 심화(BG/NBD·생존 편향) | LinkedIn CTV B2B 파이프라인; Kochava CTV 광고 형식; Amazon AMC 자체 AI 학습 API; 구글 사칭 광고대행 수사 의뢰(최근 7일 보충) |
+| 2026-12-22 | Day 3 | 프로그래매틱 기초 심화 | 입찰 지형·자동 입찰(Yahoo KDD11, Alibaba USCB KDD21, Zhang KDD14) | 시각화와 스토리텔링 심화 | Digiday 서밋 구매측 통제권; 와이든 타깃광고 금지법; 닐슨-MS 측정 연동; 웹 요청 60% 봇 |
