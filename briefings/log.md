@@ -26,3 +26,4 @@
 | 2026-12-18 | Day 1 | 광고 생태계 지도 심화 | 광고 랭킹 깔때기(Meta Andromeda, Pinterest, Meta AdKDD23·Pinterest KDD23) | 퍼널 분석 심화(집단 비교·단계 정의) + 주간 퀴즈 | AppLovin-Criteo 인수; Basis 중간선거 CTV 67%; BVDW 에이전틱 구매 정체; 카카오 카나나 비즈니스 커넥트 |
 | 2026-12-21 | Day 2 | 광고 서버와 의사결정 심화 | 예산 페이싱(LinkedIn KDD14, Twitter 블로그, DoorDash WWW26, Smart Pacing KDD15) | RFM·CLV·CAC 심화(BG/NBD·생존 편향) | LinkedIn CTV B2B 파이프라인; Kochava CTV 광고 형식; Amazon AMC 자체 AI 학습 API; 구글 사칭 광고대행 수사 의뢰(최근 7일 보충) |
 | 2026-12-22 | Day 3 | 프로그래매틱 기초 심화 | 입찰 지형·자동 입찰(Yahoo KDD11, Alibaba USCB KDD21, Zhang KDD14) | 시각화와 스토리텔링 심화 | Digiday 서밋 구매측 통제권; 와이든 타깃광고 금지법; 닐슨-MS 측정 연동; 웹 요청 60% 봇 |
+| 2026-12-23 | Day 4 | OTT/CTV 광고 심화 | 광고 묶음(ad pod) 구성 최적화(Google Ad Manager, Kumawat AdKDD22, Hulu Rajaram SSRN) | 인과 추론 심화(이중차분·성향 점수) | 독일 연방대법원 쿠키 판결; Valpak-Viamedia 우편+CTV; AI 검색광고 시장 229억 달러 전망; 쿠팡·네이버 초개인화 |
