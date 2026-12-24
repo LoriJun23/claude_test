@@ -28,3 +28,4 @@
 | 2026-12-22 | Day 3 | 프로그래매틱 기초 심화 | 입찰 지형·자동 입찰(Yahoo KDD11, Alibaba USCB KDD21, Zhang KDD14) | 시각화와 스토리텔링 심화 | Digiday 서밋 구매측 통제권; 와이든 타깃광고 금지법; 닐슨-MS 측정 연동; 웹 요청 60% 봇 |
 | 2026-12-23 | Day 4 | OTT/CTV 광고 심화 | 광고 묶음(ad pod) 구성 최적화(Google Ad Manager, Kumawat AdKDD22, Hulu Rajaram SSRN) | 인과 추론 심화(이중차분·성향 점수) | 독일 연방대법원 쿠키 판결; Valpak-Viamedia 우편+CTV; AI 검색광고 시장 229억 달러 전망; 쿠팡·네이버 초개인화 |
 | 2026-12-24 | Day 5 | 핵심 지표 심화 | 고유 도달 추정(HyperLogLog++, Apache DataSketches, WFA 평가) | 기술통계와 분포 심화(중앙값·백분위·긴 꼬리) | 링크드인 구글 DV360 CTV; CTV 공동 시청·주목도 보고서; 사파리 GPC; 공정위 광고대행사 5곳 제재 |
+| 2026-12-25 | Day 6 | 식별자와 프라이버시 심화(확정 vs 확률 매칭·가명 처리) | 확률적 ID 매칭(CIKM Cup 2016 Lian·Xie) | p값 바르게 읽기와 순위 검정 + 주간 퀴즈 | 버몬트 데이터 브로커법 광고 ID; 디즈니 휴일 시청 통계; 스탈링-트랜스유니온 CTV; 카카오싱크 메시지 |
