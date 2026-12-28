@@ -30,3 +30,4 @@
 | 2026-12-24 | Day 5 | 핵심 지표 심화 | 고유 도달 추정(HyperLogLog++, Apache DataSketches, WFA 평가) | 기술통계와 분포 심화(중앙값·백분위·긴 꼬리) | 링크드인 구글 DV360 CTV; CTV 공동 시청·주목도 보고서; 사파리 GPC; 공정위 광고대행사 5곳 제재 |
 | 2026-12-25 | Day 6 | 식별자와 프라이버시 심화(확정 vs 확률 매칭·가명 처리) | 확률적 ID 매칭(CIKM Cup 2016 Lian·Xie) | p값 바르게 읽기와 순위 검정 + 주간 퀴즈 | 버몬트 데이터 브로커법 광고 ID; 디즈니 휴일 시청 통계; 스탈링-트랜스유니온 CTV; 카카오싱크 메시지 |
 | 2026-12-28 | Day 7 | 오디언스 데이터 종류 심화(확정 vs 추정·동의 신호) | 사이트 주제 분류(Chrome Topics API, Yahoo KDD22, LDA) | A/B 설계 심화(엿보기·순차 검정) | T-Mobile 거부 후 추적 소송; 아마존 aatSession 전세계; IAB 오픈프로포절 1.0; 스태그웰 에이전트 애즈 |
+| 2026-12-29 | Day 8 | 데이터 마트 심화(입도·이력 보관·동의 신호) | 시점 맞추기(Netflix DeLorean, Airbnb Zipline/Chronon, Tecton) | 상관 vs 인과 심화(교란 변수·심슨의 역설) | 독일 TV 프로그래매틱; AdExchanger 잘못된 ID 비용; 아마존 측정 연구 API; 제조기업 긴축·광고 단가 압박 |
