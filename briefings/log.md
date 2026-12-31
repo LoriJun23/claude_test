@@ -33,3 +33,4 @@
 | 2026-12-29 | Day 8 | 데이터 마트 심화(입도·이력 보관·동의 신호) | 시점 맞추기(Netflix DeLorean, Airbnb Zipline/Chronon, Tecton) | 상관 vs 인과 심화(교란 변수·심슨의 역설) | 독일 TV 프로그래매틱; AdExchanger 잘못된 ID 비용; 아마존 측정 연구 API; 제조기업 긴축·광고 단가 압박 |
 | 2026-12-30 | Day 9 | 인구통계 ① 문제 정의·라벨 편향 심화 | 라벨 쏠림 보정(PU learning Elkan·Noto 2008, Bekker 2019, Wang ICML 2019, Wen 2019) | 회귀 심화(잔차·외삽) | TVision 유튜브 CTV 빈 방 52%; EU GDPR 기록 의무 1,000명 미만 면제; Tatari Vault-Twilio Segment; KMJ 영상광고 통합구매 |
 | 2026-12-31 | Day 10 | 인구통계 ② 피처·임베딩 심화 | 아이템 임베딩(Item2Vec MLSP16, PinSage KDD18, LightSAGE Shopee) | 결정 나무 심화(가지치기) | CTV 앱 타기팅; CTV 단가·성과 증명; X Ads MCP 100개 도구; 국내 디지털 광고 11조 공통 측정 |
+| 2027-01-01 | Day 11 | 인구통계 ③ 모델링·확률 보정 심화 | 사후 확률 보정(Platt·isotonic·temperature; Meta 2014, Guo ICML17, scikit-learn) | 그래디언트 부스팅 심화(나무 깊이·부분 샘플링·규제) + 주간 퀴즈 | 아마존 API 페이싱 지표 13개 삭제; Storyboard18 2027 독립 측정 요구; 하쿠호도·REVISIO 주목×웹전환 지표; OTT 이용률 82.9%·광고형 42.7% |
